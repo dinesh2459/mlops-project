@@ -3,6 +3,13 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+
+# --- MLflow Specifics (CRITICAL) ---
+mlruns/
+mlartifacts/
+mlflow.db
+*.db
+
 # C extensions
 *.so
 
